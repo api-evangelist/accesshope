@@ -66,16 +66,82 @@
 
 AccessHope is a Los Angeles-area health benefits company, founded in 2019 and wholly owned by City of Hope, that delivers remote cancer expertise as an employer-sponsored benefit. Its subspecialist teams review a member's pathology, imaging, molecular testing and treatment plan against the latest evidence from a coalition of National Cancer Institute-designated Comprehensive Cancer Centers — City of Hope, Dana-Farber Cancer Institute, Emory Winship, Fred Hutch, Johns Hopkins Kimmel, Northwestern Medicine Lurie, and UT Southwestern Simmons — and return guidance to the member's own local oncologist rather than moving the patient. AccessHope reports roughly 9 million covered members across 700+ employer and health-plan clients, including 70+ Fortune 500 companies. Delivery is business-to-business: employers, benefits consultants, health plans and navigation partners onboard through an eligibility file feed and an implementation-managed workflow, while members and clinical staff use credentialed web portals. AccessHope publishes no public developer program, API documentation, or machine-readable API contract.
 
+**Areas:** Company · Healthcare · Oncology · Cancer Care · Employee Benefits · Health Benefits · Digital Health · Telehealth · Second Opinion · Employer Health
+
+## AccessHope on APIs.io
+
+Everything profiled for AccessHope is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/accesshope/](https://apis.io/providers/accesshope/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Accesshope Domain Security](https://apis.io/security/accesshope/accesshope-domain-security/)
+- [Accesshope Trust Center](https://apis.io/security/accesshope/accesshope-trust-center/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.myaccesshope.org/)
-- [About](https://www.myaccesshope.org/about)
 - [Blog](https://www.myaccesshope.org/blog)
-- [News](https://www.myaccesshope.org/news)
-- [PressReleases](https://www.myaccesshope.org/press-releases)
-- [Careers](https://www.myaccesshope.org/careers)
-- [PrivacyPolicy](https://www.myaccesshope.org/privacy)
-- [TermsOfService](https://www.myaccesshope.org/terms)
-- [Login](https://app.myaccesshope.org/)
-- [LinkedIn](https://www.linkedin.com/company/accesshope)
-- [Twitter](https://twitter.com/myaccesshope)
 - [Compliance](https://www.myaccesshope.org/press-releases/accesshope-wins-2024-fortress-cybersecurity-award)
-- [BlogRSS](https://www.myaccesshope.org/blog/rss.xml)
+- [Terms of service](https://www.myaccesshope.org/terms)
+- [Privacy policy](https://www.myaccesshope.org/privacy)
+
+## API Evangelist rating
+
+**Kin Score 15.8** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 56.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 2.4 |
+| Access clarity | 43.4 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 18.8** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/accesshope/](https://apis.io/providers/accesshope/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AccessHope: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/accesshope/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
